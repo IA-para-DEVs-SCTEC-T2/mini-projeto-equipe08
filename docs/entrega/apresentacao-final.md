@@ -237,15 +237,9 @@ Disponível em `docs/FundamentAI.postman_collection.json` — 21 requests com te
 
 ---
 
-## Tempo sugerido
-
-Conforme orientação do professor em aula.
-
----
-
 ## Referências
 
-- Repositório: https://github.com/IA-para-DEVs-SCTEC-T2/FundamentAI
+- Repositório: https://github.com/IA-para-DEVs-SCTEC-T2/mini-projeto-fundamentAI
 - PRD completo: `docs/PRD.md`
 - User Stories: `docs/user_stories.md`
 - Diagramas C4: `docs/diagrams/c4/`
