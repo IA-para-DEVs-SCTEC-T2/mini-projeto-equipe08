@@ -7,6 +7,7 @@ Centralização dos links importantes do mini-projeto FundamentAI.
 | Campo | Valor |
 |-------|-------|
 | Nome do grupo | Equipe 08 |
+| Integrantes | Alysson Girotto, Michele Oliveira, Fábio José Pegoraro, Maria de Lourdes Celeski, Gustavo Carmona |
 | Projeto | FundamentAI — Analisador Fundamentalista de Ações e FIIs da B3 |
 
 ---
